@@ -1,6 +1,5 @@
-
 .experience-section {
-  background-color: #f9fafb; 
+  background-color: #f9fafb;
   padding: 70px 40px;
 }
 
@@ -29,14 +28,72 @@
 
 .experience-role {
   font-weight: 700;
-  color: #2563eb; 
+  color: #2563eb;
   margin-bottom: 10px;
+  line-height: 1.5;
 }
 
 .experience-list {
   list-style-type: disc;
   padding-left: 20px;
-  color: #374151; 
+  color: #374151;
   font-size: 0.95rem;
   line-height: 1.6;
+}
+
+/* Tablet View */
+@media (max-width: 768px) {
+  .experience-section {
+    padding: 60px 20px;
+  }
+
+  .experience-title {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+
+  .experience-card {
+    padding: 20px;
+  }
+
+  .experience-role {
+    font-size: 1rem;
+  }
+
+  .experience-list {
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+  .experience-section {
+    padding: 50px 14px;
+  }
+
+  .experience-title {
+    font-size: 1.35rem;
+    margin-bottom: 24px;
+  }
+
+  .experience-container {
+    gap: 18px;
+  }
+
+  .experience-card {
+    padding: 16px;
+    border-radius: 6px;
+  }
+
+  .experience-role {
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  .experience-list {
+    font-size: 0.88rem;
+    padding-left: 18px;
+    line-height: 1.5;
+  }
 }

@@ -9,15 +9,15 @@ const projects = [
     link: "https://github.com/Reejisha/portfolio-website",
   },
   {
-    title: "Todo App",
-    desc: "Created using React and Redux for task management with local storage and clean UI.",
-    tech: "React, Redux, CSS",
-    link: "https://github.com/Reejisha/todo-app",
+    title: " Investment Dashboard",
+    desc: "Developed a responsive dashboard to track and visualize portfolio performance using React and Redux.",
+    tech: "React, Redux, REST API ",
+    link: "",
   },
   {
-    title: "Weather Dashboard",
-    desc: "Built using Next.js and OpenWeather API for real-time weather forecasting.",
-    tech: "Next.js, API, CSS",
+    title: "E-commerce Web Application",
+    desc: "Built product listing, cart management, and user authentication features",
+    tech: "React.js, Redux, Authentication",
     link: "https://github.com/Reejisha/weather-dashboard",
   },
 ];

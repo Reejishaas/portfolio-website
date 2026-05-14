@@ -1,11 +1,20 @@
-import React from "react";
-import "./Header.css"; 
+import React, { useState } from "react";
+import "./Header.css";
 
 export const Header = () => {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <header className="header">
       <h1 className="logo">Reejisha A S</h1>
-      <nav className="nav">
+
+      {/* Hamburger Menu */}
+      <div className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>
+        ☰
+      </div>
+
+      {/* Navigation */}
+      <nav className={`nav ${menuOpen ? "active" : ""}`}>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>

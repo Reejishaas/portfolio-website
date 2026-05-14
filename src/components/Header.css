@@ -1,4 +1,4 @@
-.header{
+.header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -13,9 +13,10 @@
 .logo {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #2563eb; 
+  color: #2563eb;
 }
 
+/* Desktop Nav */
 .nav {
   display: flex;
   gap: 24px;
@@ -24,10 +25,55 @@
 
 .nav a {
   text-decoration: none;
-  color: #374151; 
+  color: #374151;
   transition: color 0.3s ease;
 }
 
 .nav a:hover {
-  color: #2563eb; 
+  color: #2563eb;
+}
+
+/* Hamburger hidden on desktop */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #2563eb;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    gap: 18px;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .nav a {
+    font-size: 1rem;
+  }
+
+  .header {
+    padding: 14px 20px;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
 }

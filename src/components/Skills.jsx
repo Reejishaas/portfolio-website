@@ -10,7 +10,7 @@ export const Skills = () => {
     "Redux",
     "HTML",
     "CSS",
-    "Tailwind",
+    "Tailwind CSS",
   ];
   const backend = ["Python", "Django", "Node.js", "MySQL", "MongoDB"];
   const tools = ["Git", "VS Code", "Postman"];
